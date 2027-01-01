@@ -1,7 +1,7 @@
-# Student Performance AI Predictor
+# AI Document Intelligence System
 
-Can a teacher use available reading and writing results to offer optional math support? This is a same-exam estimate. A forecast before the exam would need earlier records. Demographic fields are excluded from prediction. The dataset lacks study hours and attendance.
+Can a reviewer prefill expense records from receipt text? The pipeline accepts SROIE transcriptions with bounding boxes. A scan would first need a separate OCR engine. The pipeline groups boxes into rows, proposes item rows, ranks field candidates with three random forests, validates values and exports an audit table. Run extract(rows(path), field) with a matching CSV and a trained model to process another receipt.
 
-Math scores correlate with reading (0.81) and writing (0.80) in training. On 200 test records, Ridge averaged 7.36 points of absolute error versus 7.72 for the forest. These associations cannot establish the effect of a preparation course.
+The sample contains 120 documents with 12 to 59 rows each. Training used 90 documents. On the other 30, normalized matches were 17 merchant names, 29 dates and 29 numeric totals. Currency symbols are ignored. Date and currency parsing were refined after reviewing this split, so these are development results. Use a fresh merchant-separated test set before deployment.
 
-At an illustrative 60-point cutoff, Ridge missed 19 of 70 low scores. Combine the estimate with a short diagnostic and teacher input. Keep tutoring open to students the model misses and check errors across student groups before deployment.
+Long merchant names span rows and registration numbers can be appended. Receipt 010 shows a price fragment mistaken for a date. Receipt 018 returned 68.87 instead of 73.00. Require reviewer confirmation before payment, especially for names, and reconcile amounts against item sums. The 0.75 review threshold is illustrative. Scores are uncalibrated. Item rows are heuristic and lack separate ground truth.
