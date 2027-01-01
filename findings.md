@@ -1,7 +1,7 @@
-# NLP Sentiment Analysis
+# Student Performance AI Predictor
 
-Can a review team sort feedback into positive and negative queues? After cleaning, 49,577 distinct reviews remain, split almost evenly between classes. Common topic words appear on both sides. TF-IDF uses individual words and two-word phrases to distinguish opinions.
+Can a teacher use available reading and writing results to offer optional math support? This is a same-exam estimate. A forecast before the exam would need earlier records. Demographic fields are excluded from prediction. The dataset lacks study hours and attendance.
 
-Logistic regression reached 91.3% accuracy on 9,916 test reviews, compared with 88.9% for Naive Bayes. Inspect errors.csv for confident mistakes. One positive review opens with an expectation of hating the film before describing enjoyment. Another review labelled negative repeatedly praises the film, suggesting a possible annotation issue.
+Math scores correlate with reading (0.81) and writing (0.80) in training. On 200 test records, Ridge averaged 7.36 points of absolute error versus 7.72 for the forest. These associations cannot establish the effect of a preparation course.
 
-Use aggregate trends to prioritize feedback review. Sample both queues manually and validate on real customer messages before applying this movie model to support tickets. Mixed opinions and neutral comments need additional labels.
+At an illustrative 60-point cutoff, Ridge missed 19 of 70 low scores. Combine the estimate with a short diagnostic and teacher input. Keep tutoring open to students the model misses and check errors across student groups before deployment.
