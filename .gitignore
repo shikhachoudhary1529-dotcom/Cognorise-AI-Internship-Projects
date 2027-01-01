@@ -1,0 +1,8 @@
+.venv/
+.cache/
+receipts/
+*.zip
+*.part
+tree.json
+listing.json
+__pycache__/
